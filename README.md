@@ -31,7 +31,7 @@ npm run typecheck
 npm run build
 ```
 
-`npm test` runs Node's test runner. The site currently has no separate application test files.
+`npm test` runs Node's test runner for the landing page link states and pet selection behavior.
 
 ## Deploy
 
